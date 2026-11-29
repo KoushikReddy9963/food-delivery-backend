@@ -51,7 +51,7 @@ def start_consumer(group_id, topics):
             print("--------------------------")
 
     except KeyboardInterrupt:
-        print(f"Stopping {group_id}")
+        print(f"\nStopping {group_id}")
 
     finally:
         consumer.close()
